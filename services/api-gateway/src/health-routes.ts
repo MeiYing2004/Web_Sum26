@@ -1,7 +1,7 @@
 import { aggregateHealth } from '@bus/shared';
 
 const SERVICE_HEALTH_URLS: Array<{ name: string; url: string }> = [
-  { name: 'api-gateway', url: process.env.SELF_HEALTH_URL || 'http://127.0.0.1:4000/health/self' },
+  { name: 'api-gateway', url: process.env.SELF_HEALTH_URL || 'http://127.0.0.1:4001/health/self' },
   { name: 'auth-service', url: process.env.AUTH_HEALTH_URL || 'http://auth-service:9101/health' },
   { name: 'trip-service', url: process.env.TRIP_HEALTH_URL || 'http://trip-service:9103/health' },
   { name: 'seat-inventory-service', url: process.env.SEAT_HEALTH_URL || 'http://seat-inventory-service:9104/health' },

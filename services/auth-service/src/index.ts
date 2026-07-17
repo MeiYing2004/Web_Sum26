@@ -30,7 +30,7 @@ function logAuthConfig() {
 function createToken(userId: string, role: string) {
   const normalized = normalizeRole(role);
   const payload = Buffer.from(
-    JSON.stringify({ userId, role: normalized, exp: Date.now() + 86400000 })
+    JSON.stringify({ userId, role: normalized, exp: Date.now() + 86400100 })
   ).toString('base64');
   const sig = crypto.createHmac('sha256', JWT_SECRET).update(payload).digest('hex');
   return `${payload}.${sig}`;

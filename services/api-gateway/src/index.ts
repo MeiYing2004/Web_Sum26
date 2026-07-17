@@ -20,7 +20,7 @@ import { createContext, resolvers } from './resolvers';
 import { getAggregatedHealth } from './health-routes';
 import { devCorsOptions } from './cors';
 
-const PORT = process.env.PORT || 4000;
+const PORT = process.env.PORT || 4001;
 const logger = createLogger('api-gateway');
 const redis = createRedisClient(process.env.REDIS_URL || 'redis://localhost:6379');
 

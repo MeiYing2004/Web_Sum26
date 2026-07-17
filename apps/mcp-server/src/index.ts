@@ -9,7 +9,7 @@ import {
 } from '@modelcontextprotocol/sdk/types.js';
 import { REDIS_KEYS, sanitizeLocation, parseTravelDate, createRedisClient, normalizeRole, USER_ROLES } from '@bus/shared';
 
-const GRAPHQL_URL = process.env.API_GATEWAY_URL || 'http://localhost:4000/graphql';
+const GRAPHQL_URL = process.env.API_GATEWAY_URL || 'http://localhost:4001/graphql';
 const MCP_API_KEY = process.env.MCP_API_KEY || 'bus-mcp-demo-key';
 const MCP_ROLE = normalizeRole(process.env.MCP_ROLE || 'customer');
 const REDIS_URL = process.env.REDIS_URL || 'redis://localhost:6379';

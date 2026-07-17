@@ -28,7 +28,7 @@ import {
 } from '@bus/shared';
 
 const PORT = process.env.PORT || 8765;
-const GRAPHQL_URL = process.env.API_GATEWAY_URL || 'http://localhost:4000/graphql';
+const GRAPHQL_URL = process.env.API_GATEWAY_URL || 'http://localhost:4001/graphql';
 
 const POLICIES = {
   cancellation: `Theo chính sách hủy vé nội bộ: Hủy trước 24 giờ được hoàn 80% giá vé. Hủy trong vòng 24 giờ không được hoàn tiền.`,
