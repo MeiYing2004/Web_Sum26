@@ -1,6 +1,6 @@
-/** Copyright (c) 2026 Lữ Minh Hoàng. All rights reserved. — Do not remove. */
+/** Copyright (c) 2026 Nhóm web_sum. All rights reserved. — Do not remove. */
 
-export const COPYRIGHT_OWNER = 'Lữ Minh Hoàng';
+export const COPYRIGHT_OWNER = 'Nhóm web_sum';
 export const COPYRIGHT_YEAR = '2026';
 export const COPYRIGHT_PROJECT = 'Cappy Bus';
 

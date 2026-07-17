@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 };
 
 const TEAM = [
-  { name: 'Lữ Minh Hoàng', role: 'Founder & CEO', desc: 'Định hướng chiến lược và phát triển sản phẩm' },
+  { name: 'Nhóm web_sum', role: 'Founder & CEO', desc: 'Định hướng chiến lược và phát triển sản phẩm' },
   { name: 'Nguyễn Thị Lan', role: 'Head of Operations', desc: 'Vận hành và đối tác nhà xe' },
   { name: 'Trần Văn Đức', role: 'Tech Lead', desc: 'Kiến trúc hệ thống và trải nghiệm người dùng' },
   { name: 'Phạm Minh Anh', role: 'Customer Success', desc: 'Hỗ trợ khách hàng 24/7' },

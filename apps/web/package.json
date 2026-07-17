@@ -2,7 +2,7 @@
   "name": "@bus/web",
   "version": "1.0.0",
   "private": true,
-  "author": "Lữ Minh Hoàng",
+  "author": "Nhóm web_sum",
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0",
     "build": "next build",

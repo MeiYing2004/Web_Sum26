@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   description:
     'Đặt vé xe khách liên tỉnh nhanh chóng & an tâm. So sánh giá, chọn ghế trực quan, thanh toán online và nhận vé điện tử ngay lập tức.',
   keywords: ['đặt vé xe', 'vé xe khách', 'xe liên tỉnh', 'Cappy Bus', 'đặt vé online'],
-  authors: [{ name: 'Lữ Minh Hoàng' }],
-  creator: 'Lữ Minh Hoàng',
+  authors: [{ name: 'Nhóm web_sum' }],
+  creator: 'Nhóm web_sum',
   metadataBase: new URL(SITE_URL),
   manifest: '/manifest.webmanifest',
   openGraph: {
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     description: 'Đặt vé xe khách dễ dàng với Cappy Bus',
     images: ['/images/cappy-bus-logo.png'],
   },
-  other: { copyright: '© 2026 Lữ Minh Hoàng. All rights reserved.' },
+  other: { copyright: '© 2026 Nhóm web_sum. All rights reserved.' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

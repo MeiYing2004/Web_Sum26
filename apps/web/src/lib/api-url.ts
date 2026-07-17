@@ -1,4 +1,4 @@
-const API_PORT = process.env.NEXT_PUBLIC_API_PORT || '4000';
+const API_PORT = process.env.NEXT_PUBLIC_API_PORT || '4001';
 
 function isLocalhostUrl(url: string): boolean {
   return /localhost|127\.0\.0\.1/i.test(url);

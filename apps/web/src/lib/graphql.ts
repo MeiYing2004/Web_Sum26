@@ -5,7 +5,7 @@ const SERVER_GRAPHQL =
     ? `${process.env.API_GATEWAY_URL}/graphql`
     : null) ||
   process.env.NEXT_PUBLIC_GRAPHQL_URL ||
-  'http://localhost:4000/graphql';
+  'http://localhost:4001/graphql';
 
 let authTokenGetter: (() => string | null) | null = null;
 

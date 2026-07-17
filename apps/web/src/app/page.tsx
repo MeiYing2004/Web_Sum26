@@ -236,7 +236,7 @@ export default function HomePage() {
       setSearchError(
         msg.includes('UNAVAILABLE') || msg.includes('connection')
           ? 'Không kết nối được dịch vụ backend. Hãy chạy: docker compose up -d api-gateway trip-service'
-          : msg || 'Không kết nối được máy chủ. Hãy kiểm tra API đang chạy (port 4000).'
+          : msg || 'Không kết nối được máy chủ. Hãy kiểm tra API đang chạy (port 4001).'
       );
     } finally {
       setLoading(false);

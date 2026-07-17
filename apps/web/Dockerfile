@@ -1,9 +1,16 @@
 FROM node:20-alpine AS builder
 WORKDIR /app
-COPY package.json ./
+COPY package*.json tsconfig*.json ./
 COPY packages ./packages
 COPY apps/web ./apps/web
+RUN rm -rf apps/web/.next
 RUN npm install
+
+ENV NEXT_PUBLIC_GRAPHQL_URL=http://localhost:4001/graphql
+ENV NEXT_PUBLIC_WS_URL=ws://localhost:4001/graphql
+ENV NEXT_PUBLIC_API_PORT=4001
+
+RUN npm run build -w @bus/shared
 RUN npm run build -w @bus/web
 
 FROM node:20-alpine
