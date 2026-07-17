@@ -398,10 +398,10 @@ function startLocalServices() {
   });
   if (!waitForPortListening(50055, 'booking-service')) process.exit(1);
 
-  prepareLocalService(4000, ['api-gateway']);
+  prepareLocalService(4001, ['api-gateway']);
   runServiceSetup('gateway', { DEV_SKIP_BUILD: '1' });
   spawnDev('npm run dev -w @bus/api-gateway', 'gateway', {
-    PORT: '4000',
+    PORT: '4001',
     ALLOW_SIMULATE_PAYMENT: 'true',
     REDIS_URL: 'redis://localhost:6379',
     TRIP_SERVICE_URL: 'localhost:50053',
@@ -410,7 +410,7 @@ function startLocalServices() {
     AUTH_SERVICE_URL: 'localhost:50051',
     ANALYTICS_SERVICE_URL: 'localhost:50059',
   });
-  if (!waitForPortListening(4000, 'api-gateway')) process.exit(1);
+  if (!waitForPortListening(4001, 'api-gateway')) process.exit(1);
 
   prepareLocalService(8765, ['ai-service']);
   runServiceSetup('ai');
@@ -424,7 +424,7 @@ function startLocalServices() {
   console.log(`\n${tag} ═══════════════════════════════════════`);
   console.log(`${tag} ✓ Cappy Bus dev stack sẵn sàng!`);
   console.log(`${tag}   Web:     http://localhost:3000`);
-  console.log(`${tag}   GraphQL: http://localhost:4000/graphql`);
+  console.log(`${tag}   GraphQL: http://localhost:4001/graphql`);
   console.log(`${tag}   AI:      http://localhost:8765/health`);
   console.log(`${tag} ═══════════════════════════════════════\n`);
 }
@@ -498,7 +498,7 @@ function startDocker() {
     console.log(`\n${tag} Kiểm tra Postgres & Redis trên localhost...`);
     ensureLocalInfraReachable();
 
-    if (!waitForHealthy('zookeeper', 15, 4000)) {
+    if (!waitForHealthy('zookeeper', 15, 4001)) {
       console.warn(`\n${tag} ⚠ Zookeeper chưa healthy — vẫn thử Kafka...`);
     }
 
@@ -596,14 +596,14 @@ process.on('SIGTERM', () => shutdown(0));
 
 console.log(`${tag} Khởi động full stack Cappy Bus (một lệnh)\n`);
 console.log(`${tag} Web:     http://localhost:3000`);
-console.log(`${tag} Gateway: http://localhost:4000/graphql`);
+console.log(`${tag} Gateway: http://localhost:4001/graphql`);
 console.log(`${tag} Capy AI: http://localhost:8765/health`);
 const lanCandidates = getLanCandidates();
 if (lanCandidates.length) {
   console.log(`${tag} WiFi LAN (dùng IP này trên điện thoại — KHÔNG dùng 192.168.56.x VirtualBox):`);
   for (const { address, name } of lanCandidates) {
     console.log(`${tag}   http://${address}:3000  (${name})`);
-    console.log(`${tag}   API: http://${address}:4000/graphql`);
+    console.log(`${tag}   API: http://${address}:4001/graphql`);
   }
 } else {
   console.warn(`${tag} ⚠ Không tìm thấy IP WiFi/LAN — kiểm tra kết nối mạng`);

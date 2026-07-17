@@ -1,12 +1,12 @@
 /**
- * Mở Windows Firewall cho port dev (3000, 4000). Cần quyền Admin để thành công.
+ * Mở Windows Firewall cho port dev (3000, 4001). Cần quyền Admin để thành công.
  * Usage: node scripts/open-lan-firewall.cjs
  */
 const { execSync } = require('child_process');
 
 const isWin = process.platform === 'win32';
 const ports = process.argv.slice(2).map(Number).filter((p) => p > 0 && p < 65536);
-const targetPorts = ports.length ? ports : [3000, 4000];
+const targetPorts = ports.length ? ports : [3000, 4001];
 
 if (!isWin) {
   console.log('Script firewall chỉ áp dụng trên Windows.');

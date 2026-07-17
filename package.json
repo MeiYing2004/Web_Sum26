@@ -1,8 +1,8 @@
 {
   "name": "bus-booking-platform",
   "private": true,
-  "author": "Lữ Minh Hoàng",
-  "copyright": "Copyright (c) 2026 Lữ Minh Hoàng. All rights reserved.",
+  "author": "Nhóm web_sum",
+  "copyright": "Copyright (c) 2026 Nhóm web_sum. All rights reserved.",
   "workspaces": [
     "packages/*",
     "services/*",

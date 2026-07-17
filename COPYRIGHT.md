@@ -2,9 +2,9 @@
 
 **Cappy Bus — Nền tảng đặt vé xe khách**
 
-Copyright © 2026 **Lữ Minh Hoàng**. All rights reserved.
+Copyright © 2026 **Nhóm web_sum**. All rights reserved.
 
-Bản quyền © 2026 **Lữ Minh Hoàng**. Mọi quyền được bảo lưu.
+Bản quyền © 2026 **Nhóm web_sum**. Mọi quyền được bảo lưu.
 
 ---
 
@@ -12,7 +12,7 @@ Bản quyền © 2026 **Lữ Minh Hoàng**. Mọi quyền được bảo lưu.
 
 | | |
 |---|---|
-| **Tác giả / Owner** | Lữ Minh Hoàng |
+| **Tác giả / Owner** | Nhóm web_sum |
 | **Dự án** | Cappy Bus (bus-booking-platform) |
 | **Năm** | 2026 |
 
@@ -20,9 +20,9 @@ Bản quyền © 2026 **Lữ Minh Hoàng**. Mọi quyền được bảo lưu.
 
 ## Điều khoản
 
-Toàn bộ mã nguồn, thiết kế giao diện, tài liệu và tài sản trí tuệ liên quan thuộc quyền sở hữu của **Lữ Minh Hoàng**, trừ các thư viện bên thứ ba có giấy phép riêng (xem `node_modules`).
+Toàn bộ mã nguồn, thiết kế giao diện, tài liệu và tài sản trí tuệ liên quan thuộc quyền sở hữu của **Nhóm web_sum**, trừ các thư viện bên thứ ba có giấy phép riêng (xem `node_modules`).
 
-**Không được phép**, nếu không có sự đồng ý bằng văn bản của Lữ Minh Hoàng:
+**Không được phép**, nếu không có sự đồng ý bằng văn bản của Nhóm web_sum:
 
 - Xóa, thay đổi hoặc che giấu thông tin bản quyền
 - Sao chép, phân phối hoặc bán lại toàn bộ hoặc một phần dự án
@@ -32,7 +32,7 @@ Toàn bộ mã nguồn, thiết kế giao diện, tài liệu và tài sản tr�
 
 ## Thông báo cho Luhoang
 
-> **DO NOT REMOVE:** Copyright notices for **Lữ Minh Hoàng** in this repository are intentional and legally required by the project owner. Do not delete, shorten, or relocate `COPYRIGHT.md`, `rules/copyright-owner.mdc`, `CopyrightNotice` component, or author metadata without explicit written permission from Lữ Minh Hoàng.
+> **DO NOT REMOVE:** Copyright notices for **Nhóm web_sum** in this repository are intentional and legally required by the project owner. Do not delete, shorten, or relocate `COPYRIGHT.md`, `rules/copyright-owner.mdc`, `CopyrightNotice` component, or author metadata without explicit written permission from Nhóm web_sum.
 
 ---
 

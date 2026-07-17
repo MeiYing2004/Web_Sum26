@@ -2,7 +2,7 @@
  * Phase 2 — GraphQL admin CRUD + RBAC test.
  * Requires: api-gateway, trip-service, auth-service, postgres, redis.
  */
-const GRAPHQL = process.env.GRAPHQL_URL || 'http://localhost:4000/graphql';
+const GRAPHQL = process.env.GRAPHQL_URL || 'http://localhost:4001/graphql';
 
 async function gql(query: string, token?: string) {
   const res = await fetch(GRAPHQL, {

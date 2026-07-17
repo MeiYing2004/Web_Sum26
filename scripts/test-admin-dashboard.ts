@@ -1,4 +1,4 @@
-const GRAPHQL = process.env.GRAPHQL_URL || 'http://localhost:4000/graphql';
+const GRAPHQL = process.env.GRAPHQL_URL || 'http://localhost:4001/graphql';
 
 async function main() {
   const loginRes = await fetch(GRAPHQL, {

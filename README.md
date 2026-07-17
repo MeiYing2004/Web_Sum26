@@ -14,7 +14,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-*Tác giả: [Lữ Minh Hoàng](COPYRIGHT.md) · © 2026*
+*Tác giả: [Nhóm web_sum](COPYRIGHT.md) · © 2026*
 
 </div>
 
@@ -596,10 +596,10 @@ npm run dev:web        # http://localhost:3000
 
 ## 👨‍💻 Tác giả
 
-**Lữ Minh Hoàng**
+**Nhóm web_sum**
 
 - Dự án: Cappy Bus — Nền tảng đặt vé xe khách
-- © 2026 Lữ Minh Hoàng. All rights reserved.
+- © 2026 Nhóm web_sum. All rights reserved.
 - Chi tiết bản quyền: [COPYRIGHT.md](COPYRIGHT.md)
 
 ---
@@ -611,7 +611,7 @@ Dự án được phát hành theo giấy phép [MIT](LICENSE).
 ```
 MIT License
 
-Copyright (c) 2026 Lữ Minh Hoàng
+Copyright (c) 2026 Nhóm web_sum
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -636,6 +636,6 @@ SOFTWARE.
 
 <div align="center">
 
-**🚌 Cappy Bus** — Đặt vé xe khách thông minh · Made with ❤️ by Lữ Minh Hoàng
+**🚌 Cappy Bus** — Đặt vé xe khách thông minh · Made with ❤️ by Nhóm web_sum
 
 </div>

@@ -51,7 +51,7 @@ const SERVICES = {
     },
   },
   gateway: {
-    port: process.env.PORT || '4000',
+    port: process.env.PORT || '4001',
     dockerService: 'api-gateway',
     dockerMatch: 'api-gateway',
     workspace: '@bus/api-gateway',

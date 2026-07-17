@@ -1,6 +1,6 @@
 # Ghi chú Cappy Bus — Tài liệu tổng hợp
 
-> **Bản quyền © 2026 Lữ Minh Hoàng.** Mọi quyền được bảo lưu.  
+> **Bản quyền © 2026 Nhóm web_sum.** Mọi quyền được bảo lưu.  
 > **Dự án:** Cappy Bus (`bus-booking-platform`) — nhóm 5 người (FE · BE · DE · AI · DO)  
 > **Cập nhật:** tháng 6/2026
 
@@ -2554,4 +2554,4 @@ npm run test:production
 
 ---
 
-*Bản quyền © 2026 **Lữ Minh Hoàng**. All rights reserved. — Cappy Bus*
+*Bản quyền © 2026 **Nhóm web_sum**. All rights reserved. — Cappy Bus*

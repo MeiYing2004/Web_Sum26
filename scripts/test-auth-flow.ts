@@ -2,7 +2,7 @@
  * Kiểm tra luồng đăng ký → đăng nhập → đăng xuất → đăng nhập lại.
  * Chạy: npm run test:auth
  */
-const GRAPHQL_URL = process.env.GRAPHQL_URL || process.env.NEXT_PUBLIC_GRAPHQL_URL || 'http://localhost:4000/graphql';
+const GRAPHQL_URL = process.env.GRAPHQL_URL || process.env.NEXT_PUBLIC_GRAPHQL_URL || 'http://localhost:4001/graphql';
 
 type GqlResult<T> = { data?: T; errors?: Array<{ message: string }> };
 

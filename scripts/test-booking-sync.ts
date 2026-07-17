@@ -2,7 +2,7 @@
  * Test đồng bộ booking: tạo → thanh toán → my-tickets → chi tiết → tra cứu
  * Chạy: npx tsx scripts/test-booking-sync.ts
  */
-const GRAPHQL_URL = process.env.GRAPHQL_URL || 'http://localhost:4000/graphql';
+const GRAPHQL_URL = process.env.GRAPHQL_URL || 'http://localhost:4001/graphql';
 
 type GqlResult<T> = { data?: T; errors?: Array<{ message: string }> };
 
